@@ -1,0 +1,135 @@
+fazer a explicação aqui pra nao estragar o codigo la
+
+<menu> #cada um desses <> representa uma tela
+    BoxLayout: #define o fromato
+        orientation: "vertical" #faz ficar bonito :)
+        Label:
+            text: "Pedra Papel Tesoura" #titulo do gamezao
+            font_size: 40
+        Button:
+            text: "Jogar"
+            font_size: 40
+            #isso aqui que é importante nessa primeira parte basicamente:
+            #quando soltar esse botão a tela atual, ou seja o root.manager.current se torna o que eu disser
+            #nesse caso a tela atual se torna a tela intitulada de 'jogar',
+            #isso vai se repetir bastante, tanto para avançar nas telas quanto o botão de voltar
+            on_release: root.manager.current = 'jogar'
+        Button:
+            text: "Histórico"
+            font_size: 40
+            on_release: root.manager.current = 'historico'
+        Button:
+            text: "Créditos"
+            font_size: 40
+            on_release: root.manager.current = 'creditos'
+<jogar>
+    BoxLayout:
+        orientation: "vertical"
+        BoxLayout:
+            Button:
+                text: "1P - Classico"
+                font_size: 40
+                on_release: root.manager.current = 'regra1p1'
+            Button:
+                text: "2P - Classico"
+                font_size: 40
+                on_release: root.manager.current = 'menu' # aqui tem que arrumar ainda, pq caso a pessoa aperte esse botão ela volta pro menu
+        BoxLayout:
+            Button:
+                text: "1P - Lagarto Spock"
+                font_size: 40
+                on_release: root.manager.current = 'menu' #aqui tb
+            Button:
+                text: "2P - Lagarto Spock"
+                font_size: 40
+                on_release: root.manager.current = 'menu' #aqui tb
+        BoxLayout:
+            Button:
+                text: "1P - Hardcore"
+                font_size: 40
+                on_release: root.manager.current = 'menu' #aqui tb
+            Button:
+                text: "2P - Hardcore"
+                font_size: 40
+                on_release: root.manager.current = 'menu'#aqui tb
+        Button:
+            text: "Voltar"
+            font_size: 40
+            on_release: root.manager.current = 'menu' #aqui tb mas aqui voltar é o objetivo mesmo hehe
+<regra1p1> #tela pra apresentar regras
+    BoxLayout:
+        orientation: "vertical"
+        Label:
+            text: "Papel ganha de pedra"
+            font_size: 40
+        Label:
+            text: "Pedra ganha de tesoura"
+            font_size: 40
+        Label:
+            text: "Tesoura ganha de papel"
+            font_size: 40
+        Image:
+            source: "pedra_papel_tesoura_classico.jpg" #importa a imagem QUE DEVE ESTAR NA PASTA PARA RODAR e coloca ela no ngc
+            allow_stretch: True
+        BoxLayout:
+            Button:
+                text: "Voltar"
+                font_size: 40
+                on_release: root.manager.current = 'jogar'
+            Button:
+                text: "Continuar"
+                font_size: 40
+                on_release: root.manager.current = 'jogo1p1'
+<jogo1p1>
+    GridLayout:
+        cols: 3
+        rows: 3
+        Button:
+            text: "Voltar"
+            font_size: 40
+            on_release: root.manager.current = 'regra1p1'
+        Label:
+            text: ' '
+        Label:
+            text: ' '
+        Label:
+            id: escolha #esse texto eu defini um ID pra ele pq ele vai ser alterado conforme a escola do usuario
+            text: ' '
+        Label:
+            id: resultado #aqui foi pra mostrar resultado
+            font_size: 40
+            text: ' '
+        Label:
+            id: escolhabot # mesma coisa mas pra mostrar escolha do bot
+            text: ' '
+        Button: #esses proxs 3 são botoes de escolha do usuario da jogada
+            text: "Pedra"
+            id: pedra
+            font_size: 40
+            on_release: root.pedra() #no caso aqui ele chama a função (def) pedra() do cOdIg0 F0nTe
+        Button:
+            text: "Papel"
+            id: papel
+            font_size: 40
+            on_release: root.papel()
+        Button:
+            text: "Tesoura"
+            id: papel
+            font_size: 40
+            on_release: root.tesoura()
+<historico> #aqui tem q fazer td ainda
+    BoxLayout:
+        Button:
+            text: "Voltar"
+            font_size: 40
+            on_release: root.manager.current = 'menu'
+<creditos> #aqui adiciona nossos nominhos 
+    BoxLayout:
+        orientation: "vertical"
+        Label:
+            text: "Vinicius Andrade Trento"
+            font_size: 40
+        Button:
+            text: "Voltar"
+            font_size: 40
+            on_release: root.manager.current = 'menu'

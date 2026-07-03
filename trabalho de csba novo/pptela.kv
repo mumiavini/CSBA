@@ -1,0 +1,360 @@
+<menu>
+    BoxLayout:
+        orientation: "vertical"
+        Label:
+            text: "Pedra Papel Tesoura"
+            font_size: 40
+        Button:
+            text: "Jogar"
+            font_size: 40
+            on_release: root.manager.current = 'jogar'
+        Button:
+            text: "Histórico"
+            font_size: 40
+            on_release: root.manager.current = 'historico'
+        Button:
+            text: "Créditos"
+            font_size: 40
+            on_release: root.manager.current = 'creditos'
+<jogar>
+    BoxLayout:
+        orientation: "vertical"
+        BoxLayout:
+            Button:
+                text: "1P - Classico"
+                font_size: 40
+                on_release: root.manager.current = 'regra1p1'
+            Button:
+                text: "2P - Classico"
+                font_size: 40
+                on_release: root.manager.current = 'regra2p1'
+        BoxLayout:
+            Button:
+                text: "1P - Lagarto Spock"
+                font_size: 40
+                on_release: root.manager.current = 'regra1p2'
+            Button:
+                text: "2P - Lagarto Spock"
+                font_size: 40
+                on_release: root.manager.current = 'menu'
+        BoxLayout:
+            Button:
+                text: "1P - Hardcore"
+                font_size: 40
+                on_release: root.manager.current = 'regra1p3'
+            Button:
+                text: "2P - Hardcore"
+                font_size: 40
+                on_release: root.manager.current = 'menu'
+        Button:
+            text: "Voltar"
+            font_size: 40
+            on_release: root.manager.current = 'menu'
+<regra1p1>
+    BoxLayout:
+        orientation: "vertical"
+        Label:
+            text: "Papel ganha de pedra"
+            font_size: 40
+        Label:
+            text: "Pedra ganha de tesoura"
+            font_size: 40
+        Label:
+            text: "Tesoura ganha de papel"
+            font_size: 40
+        Image:
+            source: "pedra_papel_tesoura_classico.jpg"
+            size_hint: None,None
+            size: 200,200
+            pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+            on_touch_down: root.increase_image_size(self)
+            on_touch_up: root.decrease_image_size(self)
+            allow_stretch: True
+        BoxLayout:
+            Button:
+                text: "Voltar"
+                font_size: 40
+                on_press: root.manager.current = 'jogar'
+                on_release: root.manager.current = 'jogar'
+            Button:
+                text: "Continuar"
+                font_size: 40
+                on_press: root.manager.current = 'jogo1p1'
+                on_release: root.manager.current = 'jogo1p1'
+<jogo1p1>
+    GridLayout:
+        cols: 3
+        rows: 3
+        Button:
+            text: "Voltar"
+            font_size: 40
+            on_release: root.manager.current = 'regra1p1'
+        Label:
+            text: ' '
+        Label:
+            text: ' '
+        Label:
+            id: escolha
+            text: ' '
+        Label:
+            id: resultado
+            font_size: 40
+            text: ' '
+        Label:
+            id: escolhabot
+            text: ' '
+        Button:
+            text: "Pedra"
+            id: pedra
+            font_size: 40
+            on_release: root.pedra()
+        Button:
+            text: "Papel"
+            id: papel
+            font_size: 40
+            on_release: root.papel()
+        Button:
+            text: "Tesoura"
+            id: tesoura
+            font_size: 40
+            on_release: root.tesoura()
+
+<regra1p2>
+    BoxLayout:
+        orientation: 'vertical'
+        ScrollView:
+            do_scroll_x: True
+            do_scroll_y: True
+            Label:
+                size_hint_y: None
+                height: self.texture_size[1]
+                text: "Pedra esmaga lagarto \ne amassa tesoura\n\nPapel cobre pedra \ne refuta spock\n\nTesoura corta papel \ne decapita lagarto\n\nLagarto envenena spock \ne come papel\n\nSpock derrete tesoura \ne vaporiza pedra"
+                text_size: (None,None)
+                font_size: 30
+        Image:
+            source: "lagarto_spock.png"
+            size_hint: None,None
+            size: 100,100
+            pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+            on_touch_down: root.increase_image_size(self)
+            on_touch_up: root.decrease_image_size(self)
+            allow_stretch: True
+        Button:
+            text: "Continuar"
+            size_hint: None,None
+            size: root.width,100
+            font_size: 40
+            on_press: root.manager.current = 'jogo1p2'
+            on_release: root.manager.current = 'jogo1p2'
+        Button:
+            text: "Voltar"
+            size_hint: None,None
+            size: root.width,100
+            font_size: 40
+            on_press: root.manager.current = 'jogar'
+            on_release: root.manager.current = 'jogar'
+<jogo1p2>
+    BoxLayout:
+        orientation: 'vertical'
+        GridLayout:
+            cols: 3
+            rows: 3
+            Button:
+                text: "Voltar"
+                font_size: 40
+                on_release: root.manager.current = 'regra1p2'
+            Label:
+                text: ' '
+            Label:
+                text: ' '
+            Label:
+                id: escolha
+                text: ' '
+            Label:
+                id: resultado
+                font_size: 40
+                text: ' '
+            Label:
+                id: escolhabot
+                text: ' '
+            Button:
+                text: "Pedra"
+                id: pedra
+                font_size: 40
+                on_release: root.pedra()
+            Button:
+                text: "Papel"
+                id: papel
+                font_size: 40
+                on_release: root.papel()
+            Button:
+                text: "Tesoura"
+                id: papel
+                font_size: 40
+                on_release: root.tesoura()
+        BoxLayout:
+            size_hint: None,None
+            height: root.height/4
+            width: root.width
+            Button:
+                text: "Lagarto"
+                id: lagarto
+                font_size: 40
+                on_release: root.lagarto()
+            Button:
+                text: "Spock"
+                id: spock
+                font_size: 40
+                on_release: root.spock()
+
+<regra1p3>
+    BoxLayout:
+        orientation: 'vertical'
+        ScrollView:
+            do_scroll_x: True
+            do_scroll_y: True
+            Label:
+                height: self.texture_size[1]
+                text_size: None, None
+                size_hint_y: None
+                font_size: 30
+                text: 'Pedra esmaga esponja, mata humano,\n apaga o fogo e amassa tesoura\n\nArma vence o fogo, a tesoura,\n a pedra e mata humano\n\nÁgua vence a arma, a pedra,\n a tesoura e apaga o fogo\n\nAr vence a arma, a pedra,\n a água e apaga o fogo\n\nPapel cobre pedra e vence o ar,\n a água e a arma\n\nEsponja vence o ar,\n a arma e o papel e absorve a água\n\nHumano vence a esponja, o papel,\n o ar e a água\n\nTesoura vence o ar, mata humano,\n corta papel e esponja\n\nFogo vence a tesoura, queima a esponja\n e o papel e mata o humano'
+        Image:
+            source: "hardcore.png"
+            size_hint: None,None
+            size: 100,100
+            pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+            on_touch_down: root.increase_image_size(self)
+            on_touch_up: root.decrease_image_size(self)
+            size: root.width,100
+        Button:
+            text: "Continuar"
+            size_hint: None,None
+            size: root.width,100
+            font_size: 40
+            on_press: root.manager.current = 'jogar'
+            on_release: root.manager.current = 'jogar'
+        Button:
+            text: "Voltar"
+            size_hint: None,None
+            size: root.width,100
+            font_size: 40
+            on_press: root.manager.current = 'menu'
+            on_release: root.manager.current = 'menu'
+
+<regra2p1>
+    BoxLayout:
+        orientation: "vertical"
+        Label:
+            text: "Papel ganha de pedra"
+            font_size: 40
+        Label:
+            text: "Pedra ganha de tesoura"
+            font_size: 40
+        Label:
+            text: "Tesoura ganha de papel"
+            font_size: 40
+        Image:
+            source: "pedra_papel_tesoura_classico.jpg"
+            size_hint: None,None
+            size: 200,200
+            pos_hint: {'center_x': 0.5, 'center_y': 0.5}
+            on_touch_down: root.increase_image_size(self)
+            on_touch_up: root.decrease_image_size(self)
+            allow_stretch: True
+        BoxLayout:
+            Button:
+                text: "Voltar"
+                font_size: 40
+                on_press: root.manager.current = 'jogar'
+                on_release: root.manager.current = 'jogar'
+            Button:
+                text: "Continuar"
+                font_size: 40
+                on_press: root.manager.current = 'jogo2p1'
+                on_release: root.manager.current = 'jogo2p1'
+<jogo2p1>
+    GridLayout:
+        cols: 3
+        rows: 3
+        Button:
+            text: "Voltar"
+            font_size: 40
+            on_release: root.manager.current = 'regra2p1'
+        Label:
+            text: ' '    
+        Button:
+            text: "Jogar"
+            font_size: 40
+            on_release: root.jogo2p1()
+        
+        Label:
+            id: escolha
+            text: ' '
+        Label:
+            id: resultado
+            font_size: 40
+            text: ' '
+        Label:
+            id: escolhabot
+            text: ' '
+        Button:
+            text: "Pedra"
+            id: pedra
+            font_size: 40
+            on_release: root.monta_jogadas(pedra.text)
+        Button:
+            text: "Papel"
+            id: papel
+            font_size: 40
+            on_release: root.monta_jogadas(papel.text)
+        Button:
+            text: "Tesoura"
+            id: tesoura
+            font_size: 40
+            on_release: root.monta_jogadas(tesoura.text)
+
+
+<historico>
+    BoxLayout:
+        orientation: 'vertical'
+        ScrollView:
+            do_scroll_x: False
+            do_scroll_y: True
+            Label:
+                height: self.texture_size[1]
+                text_size: None, None
+                size_hint_y: None
+                id: box_layout
+                padding: root.width/4 , 0
+                font_size: 30
+                text: ' '
+        Button:
+            text: "Apresentar"
+            size_hint: None,None
+            size: root.width,100
+            font_size: 40
+            on_press: root.apresenta()
+        Button:
+            text: "Voltar"
+            size_hint: None,None
+            size: root.width,100
+            font_size: 40
+            on_release: root.manager.current = 'menu'
+
+<creditos>
+    BoxLayout:
+        orientation: "vertical"
+        Label:
+            text: "Vinicius Andrade Trento"
+            font_size: 40
+        Label:
+            text: "Ellen Giongo Triches"
+            font_size: 40
+        Label:
+            text: "Carlos Eduardo Maiorki"
+            font_size: 40
+        Button:
+            text: "Voltar"
+            font_size: 40
+            on_release: root.manager.current = 'menu'
