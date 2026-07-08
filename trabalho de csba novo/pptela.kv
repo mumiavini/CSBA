@@ -1,4 +1,8 @@
-<menu>
+# botão de jogada padrão, usado em todas as telas de jogo
+<BotaoJogada@Button>:
+    font_size: 30
+
+<menu>:
     BoxLayout:
         orientation: "vertical"
         Label:
@@ -13,10 +17,15 @@
             font_size: 40
             on_release: root.manager.current = 'historico'
         Button:
+            text: "Análise"
+            font_size: 40
+            on_release: root.manager.current = 'analise'
+        Button:
             text: "Créditos"
             font_size: 40
             on_release: root.manager.current = 'creditos'
-<jogar>
+
+<jogar>:
     BoxLayout:
         orientation: "vertical"
         BoxLayout:
@@ -36,7 +45,7 @@
             Button:
                 text: "2P - Lagarto Spock"
                 font_size: 40
-                on_release: root.manager.current = 'menu'
+                on_release: root.manager.current = 'regra2p2'
         BoxLayout:
             Button:
                 text: "1P - Hardcore"
@@ -45,12 +54,17 @@
             Button:
                 text: "2P - Hardcore"
                 font_size: 40
-                on_release: root.manager.current = 'menu'
+                on_release: root.manager.current = 'regra2p3'
         Button:
             text: "Voltar"
             font_size: 40
             on_release: root.manager.current = 'menu'
-<regra1p1>
+
+# ---------------- telas de regras ----------------
+# a mesma tela serve pro 1P e pro 2P: o botão continuar
+# abre a tela guardada em root.destino (definido no .py)
+
+<regraclassico>:
     BoxLayout:
         orientation: "vertical"
         Label:
@@ -74,52 +88,13 @@
             Button:
                 text: "Voltar"
                 font_size: 40
-                on_press: root.manager.current = 'jogar'
                 on_release: root.manager.current = 'jogar'
             Button:
                 text: "Continuar"
                 font_size: 40
-                on_press: root.manager.current = 'jogo1p1'
-                on_release: root.manager.current = 'jogo1p1'
-<jogo1p1>
-    GridLayout:
-        cols: 3
-        rows: 3
-        Button:
-            text: "Voltar"
-            font_size: 40
-            on_release: root.manager.current = 'regra1p1'
-        Label:
-            text: ' '
-        Label:
-            text: ' '
-        Label:
-            id: escolha
-            text: ' '
-        Label:
-            id: resultado
-            font_size: 40
-            text: ' '
-        Label:
-            id: escolhabot
-            text: ' '
-        Button:
-            text: "Pedra"
-            id: pedra
-            font_size: 40
-            on_release: root.pedra()
-        Button:
-            text: "Papel"
-            id: papel
-            font_size: 40
-            on_release: root.papel()
-        Button:
-            text: "Tesoura"
-            id: tesoura
-            font_size: 40
-            on_release: root.tesoura()
+                on_release: root.manager.current = root.destino
 
-<regra1p2>
+<regralagspock>:
     BoxLayout:
         orientation: 'vertical'
         ScrollView:
@@ -144,70 +119,15 @@
             size_hint: None,None
             size: root.width,100
             font_size: 40
-            on_press: root.manager.current = 'jogo1p2'
-            on_release: root.manager.current = 'jogo1p2'
+            on_release: root.manager.current = root.destino
         Button:
             text: "Voltar"
             size_hint: None,None
             size: root.width,100
             font_size: 40
-            on_press: root.manager.current = 'jogar'
             on_release: root.manager.current = 'jogar'
-<jogo1p2>
-    BoxLayout:
-        orientation: 'vertical'
-        GridLayout:
-            cols: 3
-            rows: 3
-            Button:
-                text: "Voltar"
-                font_size: 40
-                on_release: root.manager.current = 'regra1p2'
-            Label:
-                text: ' '
-            Label:
-                text: ' '
-            Label:
-                id: escolha
-                text: ' '
-            Label:
-                id: resultado
-                font_size: 40
-                text: ' '
-            Label:
-                id: escolhabot
-                text: ' '
-            Button:
-                text: "Pedra"
-                id: pedra
-                font_size: 40
-                on_release: root.pedra()
-            Button:
-                text: "Papel"
-                id: papel
-                font_size: 40
-                on_release: root.papel()
-            Button:
-                text: "Tesoura"
-                id: papel
-                font_size: 40
-                on_release: root.tesoura()
-        BoxLayout:
-            size_hint: None,None
-            height: root.height/4
-            width: root.width
-            Button:
-                text: "Lagarto"
-                id: lagarto
-                font_size: 40
-                on_release: root.lagarto()
-            Button:
-                text: "Spock"
-                id: spock
-                font_size: 40
-                on_release: root.spock()
 
-<regra1p3>
+<regrahardcore>:
     BoxLayout:
         orientation: 'vertical'
         ScrollView:
@@ -222,7 +142,6 @@
         Image:
             source: "hardcore.png"
             size_hint: None,None
-            size: 100,100
             pos_hint: {'center_x': 0.5, 'center_y': 0.5}
             on_touch_down: root.increase_image_size(self)
             on_touch_up: root.decrease_image_size(self)
@@ -232,109 +151,353 @@
             size_hint: None,None
             size: root.width,100
             font_size: 40
-            on_press: root.manager.current = 'jogar'
-            on_release: root.manager.current = 'jogar'
+            on_release: root.manager.current = root.destino
         Button:
             text: "Voltar"
             size_hint: None,None
             size: root.width,100
             font_size: 40
-            on_press: root.manager.current = 'menu'
-            on_release: root.manager.current = 'menu'
+            on_release: root.manager.current = 'jogar'
 
-<regra2p1>
+# ---------------- telas de jogo 1 player ----------------
+
+<jogo1p1>:
     BoxLayout:
-        orientation: "vertical"
-        Label:
-            text: "Papel ganha de pedra"
-            font_size: 40
-        Label:
-            text: "Pedra ganha de tesoura"
-            font_size: 40
-        Label:
-            text: "Tesoura ganha de papel"
-            font_size: 40
-        Image:
-            source: "pedra_papel_tesoura_classico.jpg"
-            size_hint: None,None
-            size: 200,200
-            pos_hint: {'center_x': 0.5, 'center_y': 0.5}
-            on_touch_down: root.increase_image_size(self)
-            on_touch_up: root.decrease_image_size(self)
-            allow_stretch: True
+        orientation: 'vertical'
         BoxLayout:
+            size_hint_y: 0.15
             Button:
                 text: "Voltar"
+                font_size: 30
+                on_release: root.manager.current = 'regra1p1'
+        BoxLayout:
+            size_hint_y: 0.1
+            Label:
+                text: 'Você'
+            Label:
+                text: 'Resultado'
+            Label:
+                text: 'Bot'
+        BoxLayout:
+            Label:
+                id: escolha
+                font_size: 30
+                text: ' '
+            Label:
+                id: resultado
                 font_size: 40
-                on_press: root.manager.current = 'jogar'
-                on_release: root.manager.current = 'jogar'
+                text: ' '
+            Label:
+                id: escolhabot
+                font_size: 30
+                text: ' '
+        GridLayout:
+            cols: 3
+            size_hint_y: 0.35
+            BotaoJogada:
+                text: "Pedra"
+                on_release: root.jogar('Pedra')
+            BotaoJogada:
+                text: "Papel"
+                on_release: root.jogar('Papel')
+            BotaoJogada:
+                text: "Tesoura"
+                on_release: root.jogar('Tesoura')
+
+<jogo1p2>:
+    BoxLayout:
+        orientation: 'vertical'
+        BoxLayout:
+            size_hint_y: 0.15
             Button:
-                text: "Continuar"
+                text: "Voltar"
+                font_size: 30
+                on_release: root.manager.current = 'regra1p2'
+        BoxLayout:
+            size_hint_y: 0.1
+            Label:
+                text: 'Você'
+            Label:
+                text: 'Resultado'
+            Label:
+                text: 'Bot'
+        BoxLayout:
+            Label:
+                id: escolha
+                font_size: 30
+                text: ' '
+            Label:
+                id: resultado
                 font_size: 40
-                on_press: root.manager.current = 'jogo2p1'
-                on_release: root.manager.current = 'jogo2p1'
-<jogo2p1>
-    GridLayout:
-        cols: 3
-        rows: 3
-        Button:
-            text: "Voltar"
-            font_size: 40
-            on_release: root.manager.current = 'regra2p1'
-        Label:
-            text: ' '    
-        Button:
-            text: "Jogar"
-            font_size: 40
-            on_release: root.jogo2p1()
-        
-        Label:
-            id: escolha
-            text: ' '
-        Label:
-            id: resultado
-            font_size: 40
-            text: ' '
-        Label:
-            id: escolhabot
-            text: ' '
-        Button:
-            text: "Pedra"
-            id: pedra
-            font_size: 40
-            on_release: root.monta_jogadas(pedra.text)
-        Button:
-            text: "Papel"
-            id: papel
-            font_size: 40
-            on_release: root.monta_jogadas(papel.text)
-        Button:
-            text: "Tesoura"
-            id: tesoura
-            font_size: 40
-            on_release: root.monta_jogadas(tesoura.text)
+                text: ' '
+            Label:
+                id: escolhabot
+                font_size: 30
+                text: ' '
+        GridLayout:
+            cols: 3
+            size_hint_y: 0.4
+            BotaoJogada:
+                text: "Pedra"
+                on_release: root.jogar('Pedra')
+            BotaoJogada:
+                text: "Papel"
+                on_release: root.jogar('Papel')
+            BotaoJogada:
+                text: "Tesoura"
+                on_release: root.jogar('Tesoura')
+            BotaoJogada:
+                text: "Lagarto"
+                on_release: root.jogar('Lagarto')
+            BotaoJogada:
+                text: "Spock"
+                on_release: root.jogar('Spock')
 
+<jogo1p3>:
+    BoxLayout:
+        orientation: 'vertical'
+        BoxLayout:
+            size_hint_y: 0.15
+            Button:
+                text: "Voltar"
+                font_size: 30
+                on_release: root.manager.current = 'regra1p3'
+        BoxLayout:
+            size_hint_y: 0.1
+            Label:
+                text: 'Você'
+            Label:
+                text: 'Resultado'
+            Label:
+                text: 'Bot'
+        BoxLayout:
+            Label:
+                id: escolha
+                font_size: 30
+                text: ' '
+            Label:
+                id: resultado
+                font_size: 40
+                text: ' '
+            Label:
+                id: escolhabot
+                font_size: 30
+                text: ' '
+        GridLayout:
+            cols: 3
+            size_hint_y: 0.5
+            BotaoJogada:
+                text: "Pedra"
+                on_release: root.jogar('Pedra')
+            BotaoJogada:
+                text: "Papel"
+                on_release: root.jogar('Papel')
+            BotaoJogada:
+                text: "Tesoura"
+                on_release: root.jogar('Tesoura')
+            BotaoJogada:
+                text: "Fogo"
+                on_release: root.jogar('Fogo')
+            BotaoJogada:
+                text: "Ar"
+                on_release: root.jogar('Ar')
+            BotaoJogada:
+                text: "Água"
+                on_release: root.jogar('Água')
+            BotaoJogada:
+                text: "Esponja"
+                on_release: root.jogar('Esponja')
+            BotaoJogada:
+                text: "Humano"
+                on_release: root.jogar('Humano')
+            BotaoJogada:
+                text: "Arma"
+                on_release: root.jogar('Arma')
 
-<historico>
+# ---------------- telas de jogo 2 players ----------------
+# o jogador 1 escolhe (aparece só um "?"), depois o jogador 2
+# escolhe e o resultado sai na hora
+
+<jogo2p1>:
+    BoxLayout:
+        orientation: 'vertical'
+        BoxLayout:
+            size_hint_y: 0.15
+            Button:
+                text: "Voltar"
+                font_size: 30
+                on_release: root.manager.current = 'regra2p1'
+            Label:
+                id: status
+                font_size: 25
+                text: 'Vez do jogador 1'
+        BoxLayout:
+            size_hint_y: 0.1
+            Label:
+                text: 'Jogador 1'
+            Label:
+                text: 'Resultado'
+            Label:
+                text: 'Jogador 2'
+        BoxLayout:
+            Label:
+                id: escolha1
+                font_size: 30
+                text: ' '
+            Label:
+                id: resultado
+                font_size: 40
+                text: ' '
+            Label:
+                id: escolha2
+                font_size: 30
+                text: ' '
+        GridLayout:
+            cols: 3
+            size_hint_y: 0.35
+            BotaoJogada:
+                text: "Pedra"
+                on_release: root.monta_jogadas('Pedra')
+            BotaoJogada:
+                text: "Papel"
+                on_release: root.monta_jogadas('Papel')
+            BotaoJogada:
+                text: "Tesoura"
+                on_release: root.monta_jogadas('Tesoura')
+
+<jogo2p2>:
+    BoxLayout:
+        orientation: 'vertical'
+        BoxLayout:
+            size_hint_y: 0.15
+            Button:
+                text: "Voltar"
+                font_size: 30
+                on_release: root.manager.current = 'regra2p2'
+            Label:
+                id: status
+                font_size: 25
+                text: 'Vez do jogador 1'
+        BoxLayout:
+            size_hint_y: 0.1
+            Label:
+                text: 'Jogador 1'
+            Label:
+                text: 'Resultado'
+            Label:
+                text: 'Jogador 2'
+        BoxLayout:
+            Label:
+                id: escolha1
+                font_size: 30
+                text: ' '
+            Label:
+                id: resultado
+                font_size: 40
+                text: ' '
+            Label:
+                id: escolha2
+                font_size: 30
+                text: ' '
+        GridLayout:
+            cols: 3
+            size_hint_y: 0.4
+            BotaoJogada:
+                text: "Pedra"
+                on_release: root.monta_jogadas('Pedra')
+            BotaoJogada:
+                text: "Papel"
+                on_release: root.monta_jogadas('Papel')
+            BotaoJogada:
+                text: "Tesoura"
+                on_release: root.monta_jogadas('Tesoura')
+            BotaoJogada:
+                text: "Lagarto"
+                on_release: root.monta_jogadas('Lagarto')
+            BotaoJogada:
+                text: "Spock"
+                on_release: root.monta_jogadas('Spock')
+
+<jogo2p3>:
+    BoxLayout:
+        orientation: 'vertical'
+        BoxLayout:
+            size_hint_y: 0.15
+            Button:
+                text: "Voltar"
+                font_size: 30
+                on_release: root.manager.current = 'regra2p3'
+            Label:
+                id: status
+                font_size: 25
+                text: 'Vez do jogador 1'
+        BoxLayout:
+            size_hint_y: 0.1
+            Label:
+                text: 'Jogador 1'
+            Label:
+                text: 'Resultado'
+            Label:
+                text: 'Jogador 2'
+        BoxLayout:
+            Label:
+                id: escolha1
+                font_size: 30
+                text: ' '
+            Label:
+                id: resultado
+                font_size: 40
+                text: ' '
+            Label:
+                id: escolha2
+                font_size: 30
+                text: ' '
+        GridLayout:
+            cols: 3
+            size_hint_y: 0.5
+            BotaoJogada:
+                text: "Pedra"
+                on_release: root.monta_jogadas('Pedra')
+            BotaoJogada:
+                text: "Papel"
+                on_release: root.monta_jogadas('Papel')
+            BotaoJogada:
+                text: "Tesoura"
+                on_release: root.monta_jogadas('Tesoura')
+            BotaoJogada:
+                text: "Fogo"
+                on_release: root.monta_jogadas('Fogo')
+            BotaoJogada:
+                text: "Ar"
+                on_release: root.monta_jogadas('Ar')
+            BotaoJogada:
+                text: "Água"
+                on_release: root.monta_jogadas('Água')
+            BotaoJogada:
+                text: "Esponja"
+                on_release: root.monta_jogadas('Esponja')
+            BotaoJogada:
+                text: "Humano"
+                on_release: root.monta_jogadas('Humano')
+            BotaoJogada:
+                text: "Arma"
+                on_release: root.monta_jogadas('Arma')
+
+# ---------------- histórico e análise ----------------
+# as duas telas se atualizam sozinhas ao abrir (on_pre_enter no .py)
+
+<historico>:
     BoxLayout:
         orientation: 'vertical'
         ScrollView:
             do_scroll_x: False
             do_scroll_y: True
             Label:
-                height: self.texture_size[1]
-                text_size: None, None
-                size_hint_y: None
                 id: box_layout
-                padding: root.width/4 , 0
-                font_size: 30
+                size_hint_y: None
+                height: self.texture_size[1]
+                font_size: 22
                 text: ' '
-        Button:
-            text: "Apresentar"
-            size_hint: None,None
-            size: root.width,100
-            font_size: 40
-            on_press: root.apresenta()
         Button:
             text: "Voltar"
             size_hint: None,None
@@ -342,7 +505,26 @@
             font_size: 40
             on_release: root.manager.current = 'menu'
 
-<creditos>
+<analise>:
+    BoxLayout:
+        orientation: 'vertical'
+        ScrollView:
+            do_scroll_x: False
+            do_scroll_y: True
+            Label:
+                id: analise_texto
+                size_hint_y: None
+                height: self.texture_size[1]
+                font_size: 25
+                text: ' '
+        Button:
+            text: "Voltar"
+            size_hint: None,None
+            size: root.width,100
+            font_size: 40
+            on_release: root.manager.current = 'menu'
+
+<creditos>:
     BoxLayout:
         orientation: "vertical"
         Label:

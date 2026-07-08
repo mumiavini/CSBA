@@ -1,0 +1,1042 @@
+[
+  {
+    "hora": "03/07/2026 14:36:58",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Pedra",
+    "jogador2": "Tesoura",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:01",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Esponja",
+    "jogador2": "Água",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:02",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Humano",
+    "jogador2": "Ar",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:03",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Pedra",
+    "jogador2": "Fogo",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:05",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Papel",
+    "jogador2": "Arma",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:06",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Tesoura",
+    "jogador2": "Humano",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:09",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Humano",
+    "jogador2": "Arma",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:11",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Água",
+    "jogador2": "Humano",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:12",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Ar",
+    "jogador2": "Humano",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:14",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Fogo",
+    "jogador2": "Papel",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:15",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Humano",
+    "jogador2": "Pedra",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:37:26",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:26",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Água",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:27",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:27",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Arma",
+    "bot": "Água",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:28",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Água",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:37:28",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:29",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Pedra",
+    "bot": "Ar",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:29",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Arma",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:29",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Esponja",
+    "bot": "Esponja",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:37:30",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Ar",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:30",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Arma",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:31",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Arma",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:32",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Arma",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:32",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Pedra",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:32",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Água",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:33",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Pedra",
+    "bot": "Papel",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:33",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Esponja",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:33",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Arma",
+    "bot": "Água",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:34",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Água",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:34",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Fogo",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:35",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Ar",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:35",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:35",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Papel",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:36",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Arma",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:36",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Pedra",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:36",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Humano",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:37:37",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Pedra",
+    "bot": "Pedra",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:37:37",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Papel",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:37",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Esponja",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:38",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Pedra",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:38",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Pedra",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:38",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Arma",
+    "bot": "Pedra",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:38",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Ar",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:39",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Esponja",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:37:39",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:39",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:37:40",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Água",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:28",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Ar",
+    "jogador2": "Fogo",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:28",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Esponja",
+    "jogador2": "Humano",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:29",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Ar",
+    "jogador2": "Água",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:30",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Arma",
+    "jogador2": "Ar",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:37",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Ar",
+    "jogador2": "Ar",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:38:38",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Esponja",
+    "jogador2": "Fogo",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:39",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Papel",
+    "jogador2": "Ar",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:39",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Humano",
+    "jogador2": "Pedra",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:40",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Papel",
+    "jogador2": "Fogo",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:41",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Humano",
+    "jogador2": "Tesoura",
+    "resultado": "Jogador 2 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:41",
+    "players": 2,
+    "modo": "hardcore",
+    "jogador1": "Água",
+    "jogador2": "Arma",
+    "resultado": "Jogador 1 vence!"
+  },
+  {
+    "hora": "03/07/2026 14:38:45",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Esponja",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:45",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Água",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:46",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:46",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Arma",
+    "bot": "Pedra",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:46",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Água",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:38:47",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:47",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Tesoura",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:47",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Arma",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:48",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Tesoura",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:48",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Ar",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:48",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Arma",
+    "bot": "Esponja",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:49",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Papel",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:49",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Humano",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:49",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Esponja",
+    "bot": "Esponja",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:38:50",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Água",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:50",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Tesoura",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:50",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:50",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Arma",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:50",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:51",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Fogo",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:38:51",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:51",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:52",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:52",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Arma",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:52",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:52",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Pedra",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:38:53",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Esponja",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:53",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Tesoura",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:38:54",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Água",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:38:54",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Ar",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:22",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Esponja",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:22",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Água",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:23",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Arma",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:23",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Água",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:45:24",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Esponja",
+    "bot": "Pedra",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:25",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Fogo",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:45:25",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Pedra",
+    "bot": "Tesoura",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:25",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Papel",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:26",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Arma",
+    "bot": "Papel",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:27",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Pedra",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:27",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Tesoura",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:27",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Água",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:27",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Água",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:45:28",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Tesoura",
+    "bot": "Papel",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:28",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Humano",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:29",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Papel",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:29",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Esponja",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:29",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Tesoura",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:30",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:30",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Humano",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:30",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Papel",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:45:31",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Papel",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:31",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Arma",
+    "bot": "Água",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:32",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Papel",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:33",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Ar",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:33",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Humano",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:33",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Humano",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:34",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Pedra",
+    "bot": "Pedra",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:45:34",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Fogo",
+    "resultado": "Empate"
+  },
+  {
+    "hora": "03/07/2026 14:45:34",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Esponja",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:35",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Humano",
+    "bot": "Pedra",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:36",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Fogo",
+    "bot": "Esponja",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:36",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Ar",
+    "bot": "Pedra",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:37",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Ar",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:37",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Pedra",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:45:37",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Esponja",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:45:38",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Tesoura",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:46:02",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Arma",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:46:02",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Água",
+    "resultado": "Vitória"
+  },
+  {
+    "hora": "03/07/2026 14:46:02",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Papel",
+    "bot": "Fogo",
+    "resultado": "Derrota"
+  },
+  {
+    "hora": "03/07/2026 14:46:16",
+    "players": 1,
+    "modo": "hardcore",
+    "jogador": "Água",
+    "bot": "Fogo",
+    "resultado": "Vitória"
+  }
+]
